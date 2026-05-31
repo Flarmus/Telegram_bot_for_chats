@@ -9,7 +9,6 @@
 
 - Python 3.10+
 - Аккаунт Telegram
-- Аккаунт на [platform.anthropic.com](https://platform.anthropic.com) (нужен API ключ)
 
 ---
 
